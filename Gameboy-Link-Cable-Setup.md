@@ -1,1 +1,0 @@
-Gameboy Link Cable Setup
