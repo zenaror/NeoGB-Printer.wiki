@@ -12,4 +12,5 @@
 * [How to use it?](https://github.com/zenaro147/NeoGB-Printer/wiki/How-to-use-it)
   * [Printer Mode](https://github.com/zenaro147/NeoGB-Printer/wiki/How-to-use-it#printer-mode)
   * [Webserver Mode](https://github.com/zenaro147/NeoGB-Printer/wiki/How-to-use-it#webserver-mode)
+    *[Using the HerrZatacke Game Boy Printer Web App (Remote Server)](https://github.com/zenaro147/NeoGB-Printer/wiki/How-to-use-it#using-the-herrzatacke-game-boy-printer-web-app-via-remote-server)
 * [Compatible Games](https://github.com/zenaro147/NeoGB-Printer/wiki/Compatible-Games)
