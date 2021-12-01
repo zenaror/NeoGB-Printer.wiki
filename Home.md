@@ -1,15 +1,15 @@
 ## User manual in brief
 ![user_manual](https://raw.githubusercontent.com/zenaro147/NeoGB-Printer/master/Supplementary_images/User_manual.png)
 
-## Builds Showcases:
+## Builds Showcases
 ![My personal prototype build - zenaro147](https://raw.githubusercontent.com/zenaro147/NeoGB-Printer/master/showcase/zenaro147.jpg)
 ![Setup by Raphaël BOICHOTy](https://raw.githubusercontent.com/zenaro147/NeoGB-Printer/master/showcase/RaphaelBOICHOT.jpg)
 
-# Posts about:
+# Posts about
 * [Hack a Day Article](https://hackaday.com/2021/10/22/an-open-source-game-boy-printer-that-doesnt-print/)
 * [Reddit post](https://www.reddit.com/r/Gameboy/comments/qdfoys/the_first_opensource_and_fully_standalone_game/)
 
-# Authors contribution:
+# Authors contribution
 * Rafael Zenaro: main code, hardware setting, new ideas, concept art, technical innovations and group facilitation.
 * Brian Khuu: architect of the Matrix, Game Boy Printer emulator core, BMP image decoder core.
 * Raphaël Boichot: serial protocol and code debugging, BMP and PNG upscalers, RGB led support, hardcore gaming with Japanese kusoge.
