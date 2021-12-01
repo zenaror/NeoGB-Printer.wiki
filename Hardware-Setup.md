@@ -16,35 +16,34 @@ Connect the Game Boy serial pins to the ESP pins following this scheme:
  __________
 |  6  4  2 |
  \_5__3__1_/ (at cable, front view, Game boy side)
-
-| Link Cable |Level Shifter|  ESP32  |
-|------------|-------------|---------|
-| Pin 1      |             |   N/A   | <- 5v from Game Boy (unnecessary)
-| Pin 2      |  HV1<->LV1  |   G19   | <- Serial Out (Game Boy side)
-| Pin 3      |  HV2<->LV2  |   G23   | <- Serial In (Game Boy side)
-| Pin 4      |             |   N/A   | <- Serial Data (unnecessary)
-| Pin 5      |  HV3<->LV3  |   G18   | <- Clock Out
-| Pin 6      |  GND<->GND  |   GND   | <- GND
-|            |      LV     |  +3.3V  | <- +3.3 volts from ESP32
-|            |      HV     |   +5V   | <- +5 volts from ESP32 or USB
 ```
+
+| Link Cable |Level Shifter|  ESP32  | Notes |
+|------------|-------------|---------| --- |
+| Pin 1      |             |   N/A   | 5v from Game Boy (unnecessary) |
+| Pin 2      |  HV1<->LV1  |   G19   | Serial Out (Game Boy side) |
+| Pin 3      |  HV2<->LV2  |   G23   | Serial In (Game Boy side) |
+| Pin 4      |             |   N/A   | Serial Data (unnecessary) |
+| Pin 5      |  HV3<->LV3  |   G18   | Clock Out |
+| Pin 6      |  GND<->GND  |   GND   | GND |
+|            |      LV     |  +3.3V  | +3.3 volts from ESP32 |
+|            |      HV     |   +5V   | +5 volts from ESP32 or USB |
+
 **⚠If the connection does not work, uncomment the line `#define INVERT_SERIAL_PINS` in config.h !⚠**
 
 ## SD Card Reader
 You need to use a [Micro SD Card Module](https://pt.aliexpress.com/item/4000002592780.html) or a [SD Card Module](https://pt.aliexpress.com/item/32523666863.html) to save the data. I highly recommend to get one, especially the [SD Card Module](https://pt.aliexpress.com/item/32523666863.html), It's more stable than [Micro SD Card Module](https://pt.aliexpress.com/item/4000002592780.html), at least during my tests.
 To use it, connect the pins following this scheme:
-```
-| SD ADAPTER |  ESP32  |
-|------------|---------|
-| CS         |   G15   | 
-| SCK        |   G14   |
-| MISO       |   G26   | <-- DON'T USE THE G12! YOU CAN USE ANY OTHER PIN AVAILABLE
-| MOSI       |   G13   |
-| GND        |   GND   |
-| VCC/5v     |   VIN   |
-| 3v3        |   N/A   |
 
-```
+| SD module |  ESP32  | Notes |
+|------------|---------| --- |
+| CS         |   G15   | |
+| SCK        |   G14   | |
+| MISO       |   G26   | DON'T USE THE G12! YOU CAN USE ANY OTHER PIN AVAILABLE |
+| MOSI       |   G13   | |
+| GND        |   GND   | |
+| VCC/5v     |   VIN   | |
+| 3v3        |   N/A   | |
 
 ## Push Button
 You will need to add a [little Push Button like this](https://pt.aliexpress.com/item/1005002824489337.html) to convert all RAW data to BMP and/or PNG. To use it, just set the `#define BTN_PUSH` in `config.h` to any pin you want.
@@ -61,13 +60,12 @@ PushButton Schematic
     |          |
 3 --|----------|-- 4
     |__________|
-
-| Button | ESP32 |
-|--------|-------|
-| 1 or 2 |  3v3  | 
-| 3 or 4 |  G34  | <-- I recommend to connect a 5K to 10K resistor to the GND together, to act as a Pull Down.
-
 ```
+
+| Button | ESP32 | Notes |
+|--------|-------| --- |
+| 1 or 2 |  3v3  | |
+| 3 or 4 |  G34  | I recommend to connect a 5K to 10K resistor to the GND together, to act as a Pull Down |
 
 ## LED Status (optional)
 You can add a [simple RGB LED like this](https://pt.aliexpress.com/item/1005002535018824.html) and/or a [standard one](https://pt.aliexpress.com/item/1936218827.html). This LED will be very useful to display the printer status, like Idle, Converting, Receiving Data, etc.
@@ -75,34 +73,30 @@ You can add a [simple RGB LED like this](https://pt.aliexpress.com/item/10050025
 To use it, you need to uncomment `#define COMMON_ANODE` or `#define COMMON_CATHODE` for RGB LED (based on your LED) or `#define LED_STATUS_PIN` to use the standard one. Edit the pins in the `config.h` based on your setup.
 If your RGB LED uses a Common Anode, connect it to the 3.3v Pin. If it's Common Cathode, connect it to the GND.
 For the other legs, you need to use at least a 220 Ohm Resistor on each RGB leg. Connect them following the example scheme below (always based on your `config.h` file)
-```
-| RGB | ESP32 |
-|-----|-------|
-|  R  |  G16  | <-- YOU CAN USE ANY GPIO AVAILABLE. Connect at least a 220 Ohm Resistor with it.
-|  G  |  G17  | <-- YOU CAN USE ANY GPIO AVAILABLE. Connect at least a 220 Ohm Resistor with it.
-|  B  |  G4   | <-- YOU CAN USE ANY GPIO AVAILABLE. Connect at least a 220 Ohm Resistor with it.
 
-```
+| RGB LED | ESP32 | Notes
+|-----|-------| --- |
+|  R  |  G16  | YOU CAN USE ANY GPIO AVAILABLE. Connect at least a 220 Ohm Resistor with it. |
+|  G  |  G17  | YOU CAN USE ANY GPIO AVAILABLE. Connect at least a 220 Ohm Resistor with it. |
+|  B  |  G4   | YOU CAN USE ANY GPIO AVAILABLE. Connect at least a 220 Ohm Resistor with it. |
+
 If you are using a standard single color LED, connect it by following the example scheme below (always based on your `config.h` file). Using a single color LED in combination with OLED display is an interesting setup.
-```
-| LED | ESP32 |
-|-----|-------|
-|  +  |  G5   | <-- ANODE LED (the long one) - YOU CAN USE ANY GPIO AVAILABLE. Connect at least a 220 Ohm Resistor with it.
-|  -  |  GND  | <-- CATHODE LED (the short one)
-```
+
+| LED | ESP32 | Motes |
+|-----|-------| --- |
+|  +  |  G5   | ANODE LED (the long one) - YOU CAN USE ANY GPIO AVAILABLE. Connect at least a 220 Ohm Resistor with it. |
+|  -  |  GND  | CATHODE LED (the short one) |
+
 
 ## OLED Display (optional)
 You can add a [tiny oled display like this](https://pt.aliexpress.com/item/32672229793.html). To use it, you need to uncomment `#define USE_OLED` and the following lines. The display will show the current status of the printer.
 
-```
-| OLED DISPLAY |   ESP32   |
-|--------------|-----------|
-| GND          |    GND    | 
-| VIN          | 5v or 3v3 |
-| SCL          |    G22    | <-- YOU CAN USE ANY GPIO AVAILABLE
-| SDA          |    G21    | <-- YOU CAN USE ANY GPIO AVAILABLE
-
-```
+| OLED DISPLAY |   ESP32   | Notes |
+|--------------|-----------| --- |
+| GND          |    GND    | |
+| VIN          | 5v or 3v3 | |
+| SCL          |    G22    | YOU CAN USE ANY GPIO AVAILABLE |
+| SDA          |    G21    | YOU CAN USE ANY GPIO AVAILABLE |
 
 ## About Power Sources
 Any 5 Volts source available will do the job as the device consumes less than 1 W: powerbank with USB cable, mobile phone with OTG cable, lithium battery with charger circuit, regular AA batteries with 5 volts regulator like the DD1205UA, etc.
