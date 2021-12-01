@@ -1,5 +1,7 @@
 * [Home](https://github.com/zenaro147/NeoGB-Printer/wiki)
 * [List of Materials](https://github.com/zenaro147/NeoGB-Printer/wiki/List-of-Materials)
+  * [Mandatory Components](https://github.com/zenaro147/NeoGB-Printer/wiki/List-of-Materials#mandatory-components)
+  * [Optional Components](https://github.com/zenaro147/NeoGB-Printer/wiki/List-of-Materials#optional-components)
 * [Hardware Setup](https://github.com/zenaro147/NeoGB-Printer/wiki/Hardware-Setup)
   * [Gameboy Link Cable](https://github.com/zenaro147/NeoGB-Printer/wiki/Hardware-Setup#gameboy-link-cable)
   * [SD Card Reader](https://github.com/zenaro147/NeoGB-Printer/wiki/Hardware-Setup#sd-card-reader)
