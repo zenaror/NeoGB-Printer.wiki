@@ -2,11 +2,11 @@
 | Piece | Where to buy | Notes |
 | --- | --- | --- |
 | ESP 32 Dev Board | [AliExpress](https://a.aliexpress.com/_mOCHLMT) | |
-| Bidirectional Level Shifter | [AliExpress](https://a.aliexpress.com/item/1005001839292815.html) | |
-| SD Card Reader | [AliExpress](https://pt.aliexpress.com/item/32523666863.html) | |
-| Push Button | [AliExpress](https://a.aliexpress.com/item/1005002824489337.html) | Attach a 5k or 10k resistor to the GND to act as a Pull Down |
-| 5k or 10k resistor | [AliExpress](https://pt.aliexpress.com/item/1005003103720339.html) | |
-| GameBoy Link Cable | [AliExpress](https://pt.aliexpress.com/item/1005002372396565.html) | |
+| Bidirectional Level Shifter | [AliExpress](https://a.aliexpress.com/item/1972791896.html) | |
+| SD Card Reader | [AliExpress](https://a.aliexpress.com/item/32523666863.html) | |
+| Push Button | [AliExpress](https://a.aliexpress.com/item/32810537906.html) | Attach a 5k or 10k resistor to the GND to act as a Pull Down |
+| 5k or 10k resistor | [AliExpress](https://a.aliexpress.com/item/1005003103720339.html) | |
+| GameBoy Link Cable | [AliExpress](https://a.aliexpress.com/item/1005002372396565.html) | |
 
 ## Optional Components
 | Piece | Where to buy | Notes |
