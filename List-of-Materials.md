@@ -1,19 +1,19 @@
 ## Mandatory Components
 | Piece | Where to buy | Notes |
 | --- | --- | --- |
-| ESP 32 Dev Board | [AliExpress](https://pt.aliexpress.com/item/1005003076977130.html) | |
-| Bidirectional Level Shifter | [AliExpress](https://pt.aliexpress.com/item/1972791896.html) | |
-| SD Card Reader | [AliExpress](https://pt.aliexpress.com/item/32523666863.html) | |
-| Push Button | [AliExpress](https://pt.aliexpress.com/item/32810537906.html) | Attach a 5k or 10k resistor to the GND to act as a Pull Down |
-| 5k or 10k resistor | [AliExpress](https://pt.aliexpress.com/item/1005003103720339.html) | |
-| GameBoy Link Cable | [AliExpress](https://pt.aliexpress.com/item/1005002372396565.html) | |
+| ESP 32 Dev Board | [AliExpress](https://www.aliexpress.com/item/1005003076977130.html) | |
+| Bidirectional Level Shifter | [AliExpress](https://www.aliexpress.com/item/1972791896.html) | |
+| SD Card Reader | [AliExpress](https://www.aliexpress.com/item/32523666863.html) | |
+| Push Button | [AliExpress](https://www.aliexpress.com/item/32810537906.html) | Attach a 5k or 10k resistor to the GND to act as a Pull Down |
+| 5k or 10k resistor | [AliExpress](https://www.aliexpress.com/item/4001082088353.html) | |
+| GameBoy Link Cable | [AliExpress](https://www.aliexpress.com/item/1005002372396565.html) | |
 
 ## Optional Components
 | Piece | Where to buy | Notes |
 | --- | --- | --- |
 | GameBoy Link Cable Breakout Board | [OSH Park](https://oshpark.com/shared_projects/srSgm3Yj) | This prevent you from cutting the Link Cable in half |
-| GameBoy Advance Link Port | [AliExpress](https://pt.aliexpress.com/item/32815359689.html) | In case if you don't want the Breakout board |
-| RGB LED | [AliExpress](https://pt.aliexpress.com/item/1005002535018824.html) | You can use both LEDs (RGB and single color), or just one of then |
-| LED | [AliExpress](https://pt.aliexpress.com/item/1936218827.html) | You can use both LEDs (RGB and single color), or just one of then |
-| 220 Ohm Resistor | [AliExpress](https://pt.aliexpress.com/item/1936218827.html) | Connect one to each positive leg of the LED  |
-| 128x32 OLED Display | [AliExpress](https://pt.aliexpress.com/item/32672229793.html) | |
+| GameBoy Advance Link Port | [AliExpress](https://www.aliexpress.com/item/32815359689.html) | In case if you don't want the Breakout board |
+| RGB LED | [AliExpress](https://www.aliexpress.com/item/1005002535018824.html) | You can use both LEDs (RGB and single color), or just one of then |
+| LED | [AliExpress](https://www.aliexpress.com/item/1936218827.html) | You can use both LEDs (RGB and single color), or just one of then |
+| 220 Ohm Resistor | [AliExpress](https://www.aliexpress.com/item/4001082088353.html | Connect one to each positive leg of the LED  |
+| 128x32 OLED Display | [AliExpress](https://www.aliexpress.com/item/32672229793.html) | |
