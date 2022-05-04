@@ -1,7 +1,9 @@
 ## Software Setup
 First of all, rename the `config.h.txt` to just `config.h` to import the pinout settings. This file contains all the options that can be changed in the emulator (pinout, OLED and LEDs features, webserver parameters, scaling factor for images, etc.). Customize it according to the board and modules you are using.
 
-To install the ESP32 board for the Arduino IDE, follow the [instructions here](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html). I highly recommended following the instructions to install via Boards Manager. (Apparently the 2.0.0 version and above has some issues with the HSPI pins. We hope the next version fix these issues. So, if you're having trouble with these versions, especially with the SD card module, use version 1.0.6 of the board. Thanks **[@6d64](https://github.com/6d64)** for the tip.)
+***
+
+To install the ESP32 board for the Arduino IDE, follow the [instructions here](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html). I highly recommended following the instructions to install via Boards Manager. (If you're having trouble with the most recent version via Board Manager, especially with the SD card module, use version 1.0.6 of the board. Thanks **[@6d64](https://github.com/6d64)** for the tip.)
 
 If you want to use the OLED Display, you need to install two Libraries from the Arduino Library Manager - `Tools > Manage Libraries...`
 * Adafruit SSD1306
