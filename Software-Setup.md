@@ -8,6 +8,9 @@ To install the ESP32 board for the Arduino IDE, follow the [instructions here](h
 If you want to use the OLED Display, you need to install two Libraries from the Arduino Library Manager - `Tools > Manage Libraries...`
 * Adafruit SSD1306
 * Adafruit GFX Library
+* ArduinoJson
+* [LovyanGFX](https://github.com/lovyan03/LovyanGFX/)
+* [NTPClient by Taranais](https://github.com/taranais/NTPClient)
 
 ## SD Card Content
 Format any size SD card in FAT32 and copy the content of the 'SD' folder to the SD card, so that **./www/** and **./E_paper/** directories are at the root. 
@@ -18,6 +21,17 @@ During use of the NeoGB Printer, new files will appear on the card.
 * **./ID_storage.bin** generates an unique ID for each print so avoid to delete it (**if deleted, the image count will restart from 1 with a risk of overwriting existing images)**. 
 * Your images will be placed at **./output/bmp/** and **./output/png/** and can be deleted as you wish.
 
+If you are using the OLED display, the IP address will shows on it to easily connect to you printer.
+
+## Access Point Configuration 
+W.I.P
+
+## WiFi Configuration 
+W.I.P
+
+## RTC Configuration 
+W.I.P
+
 ## WebServer interface (optional)
 The NeoGB Printer has an integrated WebServer to easily download your photos and delete them too. The printer will alternate between `Printer Mode` (to print and generate the image files) and `Server Mode` (to access the Web interface and manage your pictures) on each boot.
 
@@ -26,5 +40,3 @@ If you want to use it, you can uncomment the line `#define ENABLE_WEBSERVER` fro
 - **DEFAULT_AP_SSID** : Your WiFi network SSID
 - **DEFAULT_AP_PSK** : Yout WiFi network password
 - **WIFI_CONNECT_TIMEOUT** : Wifi timeout connection in ms
-
-If you are using the OLED display, the IP address will shows on it to easily connect to you printer.
