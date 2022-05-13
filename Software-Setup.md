@@ -27,27 +27,7 @@ If you are using the OLED display, the IP address will shows on it to easily con
 W.I.P
 
 ## WiFi Configuration 
-````
-{
-  "mdns": "gameboyprinter",
-  "ap": {
-    "ssid":"gameboyprinter",
-    "psk":"gameboyprinter"
-  },    
-  "network": {
-    "ssid":"Your SSID",
-    "psk":"Your wifi password"
-  },
-  "bmpimage": {
-    "output":1,
-    "scale":1
-  },
-  "pngimage": {
-    "output":1,
-    "scale":1
-  }
-}
-````
+W.I.P
 
 ## RTC Configuration 
 W.I.P
