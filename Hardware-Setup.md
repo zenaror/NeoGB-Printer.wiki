@@ -6,6 +6,8 @@ This code has been created for a "DOIT ESP32 DEVKIT V1" [ESP32 based board](http
 
 Some boards already have a SD Card slot built in. We've never tested this kind of board, but *in theory* it should work fine (as long as it has SPI pins available). If you choose to use this type of board, **we however won't be able to provide any support in case of bug**...But feel free to experiment.
 
+Another thing about ESP boards is that some boards may be required to hold the "BOOT" button to flash the board, when the "Connecting..." message shows in the Arduino IDE log.
+
 ## Gameboy Link Cable
 Gameboy Original/Color Link Cable Pinout. If you don't want to sacrifice a Link Cable, you can use this [Gameboy Link Cable Breakout PCB](https://github.com/Palmr/gb-link-cable) to connect the pins and keep your Link Cable safely ! [You can buy this board here, from OSH Park](https://oshpark.com/shared_projects/srSgm3Yj). A bit of do-it-yourself is necessary at this step if you do not use a breakout board.
 
