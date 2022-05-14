@@ -1,5 +1,6 @@
 * [Home](https://github.com/zenaro147/NeoGB-Printer/wiki)
 * [List of Materials](https://github.com/zenaro147/NeoGB-Printer/wiki/List-of-Materials)
+  * [PCB Setup](https://github.com/zenaro147/NeoGB-Printer/wiki/List-of-Materials#pcb-setup) 
   * [Mandatory Components](https://github.com/zenaro147/NeoGB-Printer/wiki/List-of-Materials#mandatory-components)
   * [Optional Components](https://github.com/zenaro147/NeoGB-Printer/wiki/List-of-Materials#optional-components)
 * [Hardware Setup](https://github.com/zenaro147/NeoGB-Printer/wiki/Hardware-Setup)
