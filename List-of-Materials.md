@@ -20,6 +20,6 @@ If you choose this option, you can find a `config.h` already configured to this,
 | GameBoy Advance Link Port | [AliExpress](https://www.aliexpress.com/item/32815359689.html) | In case if you don't want the Breakout board |
 | RGB LED | [AliExpress](https://www.aliexpress.com/item/1005002535018824.html) | You can use both LEDs (RGB and single color), or just one of then |
 | LED | [AliExpress](https://www.aliexpress.com/item/1936218827.html) | You can use both LEDs (RGB and single color), or just one of then |
-| 220 or 500 Ohm Resistor | [AliExpress](https://www.aliexpress.com/item/4001082088353.html | Connect one to each positive leg of the LED  |
+| 220 or 500 Ohm Resistor | [AliExpress](https://www.aliexpress.com/item/4001082088353.html) | Connect one to each positive leg of the LED  |
 | 128x32 OLED Display | [AliExpress](https://www.aliexpress.com/item/32672229793.html) | |
 
