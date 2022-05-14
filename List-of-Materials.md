@@ -1,3 +1,6 @@
+## PCB Setup
+If you want a easy way to build without messing with wires and solder bridges, We design a custom PCB to fit every compoment. You can check/order one [**HERE: Gameboy Printer Emulator - ESP32 PCB**](https://github.com/zenaro147/GBP-ESP32-PCB)
+
 ## Mandatory Components
 | Piece | Where to buy | Notes |
 | --- | --- | --- |
@@ -17,3 +20,4 @@
 | LED | [AliExpress](https://www.aliexpress.com/item/1936218827.html) | You can use both LEDs (RGB and single color), or just one of then |
 | 220 Ohm Resistor | [AliExpress](https://www.aliexpress.com/item/4001082088353.html | Connect one to each positive leg of the LED  |
 | 128x32 OLED Display | [AliExpress](https://www.aliexpress.com/item/32672229793.html) | |
+
