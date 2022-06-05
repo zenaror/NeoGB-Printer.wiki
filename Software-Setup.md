@@ -6,8 +6,6 @@ First of all, rename the `config.h.txt` to just `config.h` to import the pinout 
 To install the ESP32 board for the Arduino IDE, follow the [instructions here](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html). I highly recommended following the instructions to install via Boards Manager. (If you're having trouble with the most recent version via Board Manager, especially with the SD card module, use version 1.0.6 of the board. Thanks **[@6d64](https://github.com/6d64)** for the tip.)
 
 If you want to use the OLED Display, you need to install some Libraries from the Arduino Library Manager - `Tools > Manage Libraries...`
-* Adafruit SSD1306
-* Adafruit GFX Library
 * [ArduinoJson](https://github.com/bblanchon/ArduinoJson)
 * [LovyanGFX](https://github.com/lovyan03/LovyanGFX/)
 * [NTPClient by Taranais](https://github.com/taranais/NTPClient)
