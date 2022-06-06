@@ -11,51 +11,19 @@ If you want to use the OLED Display, you need to install some Libraries from the
 * [NTPClient by Taranais](https://github.com/taranais/NTPClient)
 
 ## SD Card Content
-Format any size SD card in FAT32 and copy all content of the 'SD' folder to your SD card root, so that **<SD CARD>/www/** and **<SD CARD>/E_paper/** directories are at the root. 
-* **<SD CARD>/www** contains the files for the webserver.
-* **<SD CARD>/E_paper/** contains a GNU Octave/Matlab script to transform your printer images into printings simulating the output of an actual Game Boy Printer (aka [e-paper](https://github.com/Raphael-Boichot/GameboyPrinterPaperSimulation)). 
+Format any size SD card in FAT32 and copy all content of the 'SD' folder to your SD card root, so that `<SD CARD>/www/` and `<SD CARD>/E_paper/` directories are at the root. 
+* `<SD CARD>/www` contains the files for the webserver.
+* `<SD CARD>/E_paper/` contains a GNU Octave/Matlab script to transform your printer images into printings simulating the output of an actual Game Boy Printer (aka [e-paper](https://github.com/Raphael-Boichot/GameboyPrinterPaperSimulation)). 
 
 During use of the NeoGB Printer, new files will appear on the card. 
-* **./ID_storage.bin** generates an unique ID for each print so avoid to delete it (**if deleted, the image count will restart from 1 with a risk of overwriting existing images)**. 
-* Your images will be placed at **./output/bmp/** and **./output/png/** and can be deleted as you wish.
+* `<SD CARD>/ID_storage.bin` generates an unique ID for each print so avoid to delete it **(if deleted, the image count will restart from 1 with a risk of overwriting existing images)**. 
+* Your images will be placed at `<SD CARD>/output/bmp/` and `<SD CARD>/output/png/` and can be deleted as you wish.
 
 If you are using the OLED display, the IP address will shows on it to easily connect to you printer.
 
-## conf.json Configuration File
-This file will store all customizable configurations, like the mDNS, AccessPoint settings (if the NeoGBP can't connect to a valid network), WiFi settings (useful to access the Web Interface in any device and retrieve the current Date/Time information via NTP during each boot) and Image Scale Factor for both formats (BMP and PNG). Any information in this file will replace the default value in the Arduino IDE code. 
-
-The file is located in `<SD CARD>\www\conf.json`.
-
-This the file schema:
-````
-{
-  "mdns": "gbprinter",
-  "ap": {
-    "ssid":"gbprinter",
-    "psk":"gbprinter"
-  },    
-  "network": {
-    "ssid":"Your SSID",
-    "psk":"Your wifi password"
-  },
-  "bmpimage": {
-    "scale":1
-  },
-  "pngimage": {
-    "scale":1
-  }
-}
-````
-
-* `mdns` - Change the name by which the printer will be accessible
-* `ap` - AccessPoint settings. Enter your own SSID/Password to access the printer when the NeoGBP can't connect to a valid WiFi network.
-* `network` - Your WiFi Network settings. Enter your WiFi SSID/Password make the printer connects to your Local Network and access the NeoGBP through any device
-* `bmpimage` - Set a new upscale value for your BMP images (Set 0 to disable the BMP output)
-* `pngimage` - Set a new upscale value for your PNG images (Set 0 to disable the PNG output)
-
 
 ## config.h Configuration File
-
+This file will store all pins configurations and default values.
 
 #### Gameboy Link Cable Definitions
 * `#define ESP_MOSI_PIN` - Define the MOSI pin of your ESP board (see the Pinout map of your board)
@@ -114,3 +82,36 @@ The NeoGB Printer has an integrated WebServer to easily download your photos and
 #### RTC Definitions
  * `#define RTC_TIMEZONE`  - Set your TimeZone UTC offset (In my case, is -3)
  * `#define RTC_TIMEDIFF` - Since the included RTC in the ESP is not so accurate, it could be necessary to add this little "time adjust" to match with your actual Date/Time (in ms). Each board will have his own value
+
+
+## conf.json Configuration File
+This file will store all customizable configurations, like the mDNS, AccessPoint settings (if the NeoGBP can't connect to a valid network), WiFi settings (useful to access the Web Interface in any device and retrieve the current Date/Time information via NTP during each boot) and Image Scale Factor for both formats (BMP and PNG). Any information in this file will replace the default value in the Arduino IDE code. 
+
+The file is located in `<SD CARD>\www\conf.json`.
+
+This the file schema:
+````
+{
+  "mdns": "gbprinter",
+  "ap": {
+    "ssid":"gbprinter",
+    "psk":"gbprinter"
+  },    
+  "network": {
+    "ssid":"Your SSID",
+    "psk":"Your wifi password"
+  },
+  "bmpimage": {
+    "scale":1
+  },
+  "pngimage": {
+    "scale":1
+  }
+}
+````
+
+* `mdns` - Change the name by which the printer will be accessible
+* `ap` - AccessPoint settings. Enter your own SSID/Password to access the printer when the NeoGBP can't connect to a valid WiFi network.
+* `network` - Your WiFi Network settings. Enter your WiFi SSID/Password make the printer connects to your Local Network and access the NeoGBP through any device
+* `bmpimage` - Set a new upscale value for your BMP images (Set 0 to disable the BMP output)
+* `pngimage` - Set a new upscale value for your PNG images (Set 0 to disable the PNG output)
