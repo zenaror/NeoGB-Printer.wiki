@@ -35,7 +35,7 @@
 - *Doraemon no Game Boy de Asobouyo Deluxe 10 (ドラえもんのGBであそぼうよ デラックス10)*
 - *Doraemon no Quiz Boy (ドラえもんのクイズボーイ)*
 - *Dungeon Savior (ダンジョンセイバー)*
-- *E.T.: Digital Companion (never released in Japan)*
+- *E.T.: Digital Companion (never released in Japan)* - **Requires a short press to separate images**
 - *Fairy Kitty no Kaiun Jiten: Yousei no Kuni no Uranai Shugyou (フェアリーキティの開運辞典 妖精の国の占い修行)*
 - *Fisher-Price Rescue Heroes: Fire Frenzy (never released in Japan)*
 - *Game Boy Camera or Pocket Camera (ポケットカメラ)*
@@ -62,7 +62,7 @@
 - *Logical (never released in Japan)*
 - *Love Hina Pocket (ラブ ひな)*
 - *Magical Drop (never released in Japan)*
-- *Mary-Kate and Ashley Pocket Planner (never released in Japan)*
+- *Mary-Kate and Ashley Pocket Planner (never released in Japan)* - **Requires a short press to separate images**
 - *McDonald's Monogatari : Honobono Tenchou Ikusei Game (マクドナルド物語)*
 - *Mickey's Racing Adventure (never released in Japan)*
 - *Mickey's Speedway USA (never released in Japan)*
