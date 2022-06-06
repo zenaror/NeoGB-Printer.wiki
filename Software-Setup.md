@@ -1,8 +1,4 @@
 ## Software Setup
-First of all, rename the `config.h.txt` to just `config.h` to import the pinout settings. This file contains all the options that can be changed in the emulator (pinout, OLED and LEDs features, webserver parameters, scaling factor for images, etc.). Customize it according to the board and modules you are using.
-
-***
-
 To install the ESP32 board for the Arduino IDE, follow the [instructions here](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html). I highly recommended following the instructions to install via Boards Manager. (If you're having trouble with the most recent version via Board Manager, especially with the SD card module, use version 1.0.6 of the board. Thanks **[@6d64](https://github.com/6d64)** for the tip.)
 
 If you want to use the OLED Display, you need to install some Libraries from the Arduino Library Manager - `Tools > Manage Libraries...`
@@ -23,7 +19,9 @@ If you are using the OLED display, the IP address will shows on it to easily con
 
 
 ## config.h Configuration File
-This file will store all pins configurations and default values.
+First of all, rename the `config.h.txt` to just `config.h` to import the pinout settings. This file contains all the to make the hardware works properly (pinout, OLED and LEDs features, enable webserver, default scaling factor for images, etc.). Customize it according to the board and modules you are using.
+
+Inside the folder `neogb_printer/config.h presets/` you can find some ready to use configs for some boards/builds
 
 #### Gameboy Link Cable Definitions
 * `#define ESP_MOSI_PIN` - Define the MOSI pin of your ESP board (see the Pinout map of your board)
