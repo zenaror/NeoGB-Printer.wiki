@@ -11,9 +11,9 @@ If you want to use the OLED Display, you need to install some Libraries from the
 * [NTPClient by Taranais](https://github.com/taranais/NTPClient)
 
 ## SD Card Content
-Format any size SD card in FAT32 and copy all content of the 'SD' folder to your SD card root, so that **./www/** and **./E_paper/** directories are at the root. 
-* **./www** contains the files for the webserver.
-* **./E_paper/** contains a GNU Octave/Matlab script to transform your printer images into printings simulating the output of an actual Game Boy Printer (aka [e-paper](https://github.com/Raphael-Boichot/GameboyPrinterPaperSimulation)). 
+Format any size SD card in FAT32 and copy all content of the 'SD' folder to your SD card root, so that **<SD CARD>/www/** and **<SD CARD>/E_paper/** directories are at the root. 
+* **<SD CARD>/www** contains the files for the webserver.
+* **<SD CARD>/E_paper/** contains a GNU Octave/Matlab script to transform your printer images into printings simulating the output of an actual Game Boy Printer (aka [e-paper](https://github.com/Raphael-Boichot/GameboyPrinterPaperSimulation)). 
 
 During use of the NeoGB Printer, new files will appear on the card. 
 * **./ID_storage.bin** generates an unique ID for each print so avoid to delete it (**if deleted, the image count will restart from 1 with a risk of overwriting existing images)**. 
