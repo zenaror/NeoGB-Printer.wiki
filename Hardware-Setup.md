@@ -49,6 +49,8 @@ To use it, connect the pins following this scheme:
 | VCC/5v     |   VIN   | |
 | 3v3        |   N/A   | |
 
+PS: If you experience some kind of issue involving the SD card (corrupted image dumps or some random values on Oled Display) try to use a faster SD card, for example, a Class 10 SD card. This kind of issue affects especially the LilyGo TTGO Board users.
+
 ## Push Button
 You will need to add a [little Push Button like this](https://pt.aliexpress.com/item/1005002824489337.html) to convert all RAW data to BMP and/or PNG. To use it, just set the `#define BTN_PUSH` in `config.h` to any pin you want.
 
