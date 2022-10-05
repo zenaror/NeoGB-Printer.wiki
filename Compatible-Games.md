@@ -1,6 +1,6 @@
 # List of homebrew projects compatible with the NeoGB Printer:
 * [2bit PXLR Studio](https://github.com/HerrZatacke/custom-camera-rom) - Simply the most badass project since the Game Boy Camera was invented !
-* [Photo!](https://github.com/untoxa/gb-photo) - A fork of 2bit PXLR Studio with advanced features.
+* [Photo!](https://github.com/untoxa/gb-photo) - A fork of 2bit PXLR Studio with advanced features. (Doesn't work the Fast print mode)
 * [reini1305 - gb_snake](https://github.com/reini1305/gb_snake) - perfect emulation.
 * [reini1305 - gb_bannerprinter](https://github.com/reini1305/gb_bannerprinter) - perfect emulation.
 * [The-Arduino-SD-Game-Boy-Printer](https://github.com/Raphael-Boichot/The-Arduino-SD-Game-Boy-Printer) - it is convoluted but possible. It can be used as debug tool.
