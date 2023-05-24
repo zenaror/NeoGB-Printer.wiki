@@ -6,7 +6,7 @@ If you choose this option, you can find a `config.h` already configured to this,
 ## Mandatory Components
 | Piece | Where to buy | Notes |
 | --- | --- | --- |
-| ESP 32 Dev Board | [AliExpress](https://www.aliexpress.com/item/1005003076977130.html) | |
+| ESP 32 Dev Board | [AliExpress](https://www.aliexpress.com/item/1005001636295529.html) | If you plan to use the PCB, you must get a 38pins version |
 | Bidirectional Level Shifter | [AliExpress](https://www.aliexpress.com/item/1972791896.html) | |
 | SD Card Reader | [AliExpress](https://www.aliexpress.com/item/32523666863.html) | |
 | Push Button | [AliExpress](https://www.aliexpress.com/item/32810537906.html) | Attach a 5k or 10k resistor to the GND to act as a Pull Down |
