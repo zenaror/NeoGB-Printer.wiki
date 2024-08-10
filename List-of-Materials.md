@@ -1,5 +1,5 @@
 ## PCB Setup
-If you want a easy way to build without messing with wires and solder bridges, We design a custom PCB to fit every compoment. You can check/order one [**HERE: Gameboy Printer Emulator - ESP32 PCB**](https://github.com/zenaro147/GBP-ESP32-PCB)
+If you want a easy way to build without messing with wires and solder bridges, We design a custom PCB to fit every compoment. You can check/order one [**HERE: Gameboy Printer Emulator - ESP32 PCB**](https://github.com/zenaro147/NeoGB-Printer/tree/master/NeoGB_Printer_PCB)
 
 If you choose this option, you can find a `config.h` already configured to this, inside the `config.h presets/ESP32 Devkit 38pins` folder.
 
