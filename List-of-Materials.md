@@ -21,5 +21,5 @@ If you choose this option, you can find a `config.h` already configured to this,
 | RGB LED | [AliExpress](https://www.aliexpress.com/item/1005002535018824.html) | You can use both LEDs (RGB and single color), or just one of then |
 | LED | [AliExpress](https://www.aliexpress.com/item/1936218827.html) | You can use both LEDs (RGB and single color), or just one of then |
 | 220 or 500 Ohm Resistor | [AliExpress](https://pt.aliexpress.com/item/1005009355640807.html) | Connect one to each positive leg of the LED  |
-| 128x32 OLED Display | [AliExpress](https://www.aliexpress.com/item/32672229793.html) | |
+| 128x32 OLED Display | [AliExpress](https://pt.aliexpress.com/item/1005012197972258.html) | |
 
