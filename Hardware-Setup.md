@@ -1,5 +1,5 @@
 ## Hardware Setup
-This code has been created for a "DOIT ESP32 DEVKIT V1" [ESP32 based board](https://github.com/espressif/arduino-esp32/). All my tests was executed using [this chinese board](https://pt.aliexpress.com/item/1005012002673742.html). You can use any other board available in the market. Just make sure of few points:
+This code has been created for a "DOIT ESP32 DEVKIT V1" [ESP32 based board](https://github.com/espressif/arduino-esp32/). All my tests was executed using an ESP32 board with 38 pins. You can use any other board available in the market. Just make sure of few points:
 * The number of total pins available in the board doesn't matter (Could be with 30 pins, 36 pins, 38 pins, whatever)
 * It's a **Dual Core module** (some ESP32 modules are single core, like the ESP32-S2 and ESP32-C3)
 * Have, at least, **2 SPI pins groups** [like this example](https://4.bp.blogspot.com/-nGLtB2nUrDg/Wp6DQbzcJMI/AAAAAAAABq0/A6Z46p0SQSEdERWocWL94oUmeATMQre4wCLcBGAs/s1600/3.png) (normally it's called HSPI and VSPI, or sometimes have one called SPI and the other called VSPI or HSPI), make sure to check the pinout before buy one;
@@ -11,7 +11,7 @@ Another thing about ESP boards is that some boards may be required to hold the "
 ## Gameboy Link Cable
 Gameboy Original/Color Link Cable Pinout. If you don't want to sacrifice a Link Cable, you can use this [Gameboy Link Cable Breakout PCB](https://github.com/Palmr/gb-link-cable) to connect the pins and keep your Link Cable safely ! [You can buy this board here, from OSH Park](https://oshpark.com/shared_projects/srSgm3Yj). A bit of do-it-yourself is necessary at this step if you do not use a breakout board.
 
-Different from Arduino that operates in 5V like the GameBoy, the ESP32 operate is in 3.3V on its pins by default. You will need a [tiny bidirectionnal Level Shifter like this](https://pt.aliexpress.com/item/1005006139041941.html?gatewayAdapt=glo2bra) to handle the communication protocol and prevent any overvoltage/undervoltage from any side. Direct connection between Game Boy and ESP pins without level shifter may work but we do not recommend this for long term reliability reasons.
+Different from Arduino that operates in 5V like the GameBoy, the ESP32 operate is in 3.3V on its pins by default. You will need a Bidirectionnal Level Shifter (5v <> 3.3v) to handle the communication protocol and prevent any overvoltage/undervoltage from any side. Direct connection between Game Boy and ESP pins without level shifter may work but we do not recommend this for long term reliability reasons.
 
 Connect the Game Boy serial pins to the ESP pins following this scheme:
 
@@ -36,8 +36,7 @@ Connect the Game Boy serial pins to the ESP pins following this scheme:
 **⚠If the connection does not work, uncomment the line `#define INVERT_SERIAL_PINS` in config.h !⚠**
 
 ## SD Card Reader
-You need to use a [Micro SD Card Module](https://pt.aliexpress.com/item/4000002592780.html) or a [SD Card Module](https://pt.aliexpress.com/item/32523666863.html) to save the data. I highly recommend to get one, especially the [SD Card Module](https://pt.aliexpress.com/item/32523666863.html), It's more stable than [Micro SD Card Module](https://pt.aliexpress.com/item/4000002592780.html), at least during my tests.
-To use it, connect the pins following this scheme:
+You need to use a Micro SD Card Module or a SD Card Module to save the data. To use it, connect the pins following this scheme:
 
 | SD module |  ESP32  | Notes |
 |------------|---------| --- |
@@ -52,7 +51,7 @@ To use it, connect the pins following this scheme:
 PS: If you experience some kind of issue involving the SD card (corrupted image dumps or some random values on Oled Display) try to use a faster SD card, for example, a Class 10 SD card. This kind of issue affects especially the LilyGo TTGO Board users. [Issue #22](https://github.com/zenaro147/NeoGB-Printer/issues/22#issue-1368911228)
 
 ## Push Button
-You will need to add a [little Push Button like this](https://pt.aliexpress.com/item/1005002824489337.html) to convert all RAW data to BMP and/or PNG. To use it, just set the `#define BTN_PUSH` in `config.h` to any pin you want.
+You will need to add a Push Button to convert all RAW data to BMP and/or PNG. To use it, just set the `#define BTN_PUSH` in `config.h` to any pin you want.
 
 The function is simple:
 * Single short press: Force to refresh the image ID after printing (only two games require this action: `E.T.: Digital Companion` and `Mary-Kate and Ashley Pocket Planner`).
@@ -74,7 +73,7 @@ PushButton Schematic
 | 3 or 4 |  G34  | I recommend to connect a 5K to 10K resistor to the GND together, to act as a Pull Down |
 
 ## LED Status (optional)
-You can add a [simple RGB LED like this](https://pt.aliexpress.com/item/1005002535018824.html) and/or a [standard one](https://pt.aliexpress.com/item/1936218827.html). This LED will be very useful to display the printer status, like Idle, Converting, Receiving Data, etc.
+You can add an RGB LED  and/or a standard one. This LED will be very useful to display the printer status, like Idle, Converting, Receiving Data, etc.
 
 To use it, you need to uncomment `#define COMMON_ANODE` or `#define COMMON_CATHODE` for RGB LED (based on your LED) or `#define LED_STATUS_PIN` to use the standard one. Edit the pins in the `config.h` based on your setup.
 If your RGB LED uses a Common Anode, connect it to the 3.3v Pin. If it's Common Cathode, connect it to the GND.
@@ -95,7 +94,7 @@ If you are using a standard single color LED, connect it by following the exampl
 
 
 ## OLED Display (optional)
-You can add a [tiny oled display like this](https://pt.aliexpress.com/item/32672229793.html). To use it, you need to uncomment `#define USE_OLED` and the following lines. The display will show the current status of the printer.
+You can add a 128x32 OLED Display. To use it, you need to uncomment `#define USE_OLED` and the following lines. The display will show the current status of the printer.
 
 | OLED DISPLAY |   ESP32   | Notes |
 |--------------|-----------| --- |
